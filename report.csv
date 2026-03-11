@@ -1,0 +1,11 @@
+﻿source,src_ip,signature,severity,ip,status,detections
+suricata,185.220.101.1,ET SCAN Possible Nmap Scan,2.0,,,
+suricata,185.220.101.1,ET MALWARE Suspicious DNS Query,1.0,,,
+suricata,45.33.32.156,ET POLICY External IP Lookup,3.0,,,
+suricata,185.220.101.1,ET TROJAN Possible C2 Traffic,1.0,,,
+suricata,203.0.113.50,ET WEB_SERVER Suspicious Request,2.0,,,
+api_imitation,,,,185.220.101.1,suspicious,2.0
+api_imitation,,,,8.8.8.8,clean,0.0
+api_imitation,,,,45.33.32.156,suspicious,2.0
+api_imitation,,,,192.168.1.100,clean,0.0
+api_imitation,,,,203.0.113.50,clean,0.0

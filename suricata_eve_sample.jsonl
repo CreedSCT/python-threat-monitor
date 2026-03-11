@@ -1,0 +1,7 @@
+{"timestamp":"2026-03-10T10:15:20.123456","event_type":"alert","src_ip":"185.220.101.1","dest_ip":"192.168.1.10","proto":"TCP","alert":{"signature":"ET SCAN Possible Nmap Scan","severity":2}}
+{"timestamp":"2026-03-10T10:16:21.123456","event_type":"alert","src_ip":"185.220.101.1","dest_ip":"192.168.1.15","proto":"TCP","alert":{"signature":"ET MALWARE Suspicious DNS Query","severity":1}}
+{"timestamp":"2026-03-10T10:17:22.123456","event_type":"dns","src_ip":"8.8.8.8","dest_ip":"192.168.1.20","proto":"UDP"}
+{"timestamp":"2026-03-10T10:18:23.123456","event_type":"alert","src_ip":"45.33.32.156","dest_ip":"192.168.1.25","proto":"TCP","alert":{"signature":"ET POLICY External IP Lookup","severity":3}}
+{"timestamp":"2026-03-10T10:19:24.123456","event_type":"flow","src_ip":"192.168.1.100","dest_ip":"1.1.1.1","proto":"UDP"}
+{"timestamp":"2026-03-10T10:20:25.123456","event_type":"alert","src_ip":"185.220.101.1","dest_ip":"192.168.1.30","proto":"TCP","alert":{"signature":"ET TROJAN Possible C2 Traffic","severity":1}}
+{"timestamp":"2026-03-10T10:21:26.123456","event_type":"alert","src_ip":"203.0.113.50","dest_ip":"192.168.1.35","proto":"TCP","alert":{"signature":"ET WEB_SERVER Suspicious Request","severity":2}}

@@ -1,0 +1,62 @@
+[
+    {
+        "source": "suricata",
+        "src_ip": "185.220.101.1",
+        "signature": "ET SCAN Possible Nmap Scan",
+        "severity": 2
+    },
+    {
+        "source": "suricata",
+        "src_ip": "185.220.101.1",
+        "signature": "ET MALWARE Suspicious DNS Query",
+        "severity": 1
+    },
+    {
+        "source": "suricata",
+        "src_ip": "45.33.32.156",
+        "signature": "ET POLICY External IP Lookup",
+        "severity": 3
+    },
+    {
+        "source": "suricata",
+        "src_ip": "185.220.101.1",
+        "signature": "ET TROJAN Possible C2 Traffic",
+        "severity": 1
+    },
+    {
+        "source": "suricata",
+        "src_ip": "203.0.113.50",
+        "signature": "ET WEB_SERVER Suspicious Request",
+        "severity": 2
+    },
+    {
+        "source": "api_imitation",
+        "ip": "185.220.101.1",
+        "status": "suspicious",
+        "detections": 2
+    },
+    {
+        "source": "api_imitation",
+        "ip": "8.8.8.8",
+        "status": "clean",
+        "detections": 0
+    },
+    {
+        "source": "api_imitation",
+        "ip": "45.33.32.156",
+        "status": "suspicious",
+        "detections": 2
+    },
+    {
+        "source": "api_imitation",
+        "ip": "192.168.1.100",
+        "status": "clean",
+        "detections": 0
+    },
+    {
+        "source": "api_imitation",
+        "ip": "203.0.113.50",
+        "status": "clean",
+        "detections": 0
+    }
+]
